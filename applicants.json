@@ -1,0 +1,170 @@
+[
+  {
+    "id": "001",
+    "nome": "Carlos Eduardo Silva",
+    "email": "carlos.silva@email.com",
+    "telefone": "(11) 98765-4321",
+    "experiencia_anos": 5,
+    "nivel": "Pleno",
+    "habilidades": ["Python", "Machine Learning", "SQL", "TensorFlow", "Pandas", "Scikit-learn", "Docker"],
+    "idiomas": ["Português", "Inglês intermediário"],
+    "formacao": "Bacharelado em Ciência da Computação - USP",
+    "historico": [
+      {
+        "empresa": "TechCorp",
+        "cargo": "Data Scientist",
+        "periodo": "2021-2024",
+        "descricao": "Desenvolvimento de modelos preditivos para churn, análise de dados de clientes, criação de dashboards em Power BI."
+      },
+      {
+        "empresa": "StartupXYZ",
+        "cargo": "Analista de Dados",
+        "periodo": "2019-2021",
+        "descricao": "ETL, análise exploratória, relatórios automatizados com Python."
+      }
+    ],
+    "pretensao_salarial": 12000,
+    "disponibilidade": "30 dias",
+    "regime": "CLT ou PJ",
+    "resumo": "Cientista de dados com foco em modelos preditivos e análise exploratória. Experiência sólida em Python e ML."
+  },
+  {
+    "id": "002",
+    "nome": "Fernanda Lima Rocha",
+    "email": "fernanda.rocha@email.com",
+    "telefone": "(21) 97654-3210",
+    "experiencia_anos": 8,
+    "nivel": "Sênior",
+    "habilidades": ["Java", "Spring Boot", "Microservices", "AWS", "Kubernetes", "Docker", "SQL", "REST API"],
+    "idiomas": ["Português", "Inglês avançado", "Espanhol básico"],
+    "formacao": "Mestrado em Engenharia de Software - UNICAMP",
+    "historico": [
+      {
+        "empresa": "Banco Digital S.A.",
+        "cargo": "Engenheira de Software Sênior",
+        "periodo": "2020-2024",
+        "descricao": "Arquitetura de microservices, liderança técnica de squad de 6 pessoas, migração para cloud AWS."
+      },
+      {
+        "empresa": "Consultoria ABC",
+        "cargo": "Desenvolvedora Java",
+        "periodo": "2016-2020",
+        "descricao": "Desenvolvimento de sistemas financeiros com Java EE, integrações via REST e SOAP."
+      }
+    ],
+    "pretensao_salarial": 22000,
+    "disponibilidade": "Imediata",
+    "regime": "PJ",
+    "resumo": "Engenheira sênior com vasta experiência em Java e arquitetura de sistemas distribuídos para o setor financeiro."
+  },
+  {
+    "id": "003",
+    "nome": "Rafael Mendes Costa",
+    "email": "rafael.costa@email.com",
+    "telefone": "(31) 96543-2109",
+    "experiencia_anos": 2,
+    "nivel": "Júnior",
+    "habilidades": ["JavaScript", "React", "Node.js", "HTML", "CSS", "Git", "MongoDB"],
+    "idiomas": ["Português", "Inglês básico"],
+    "formacao": "Tecnólogo em Análise e Desenvolvimento de Sistemas - FATEC",
+    "historico": [
+      {
+        "empresa": "Agência Web Criativa",
+        "cargo": "Desenvolvedor Front-end",
+        "periodo": "2022-2024",
+        "descricao": "Desenvolvimento de interfaces React, integração com APIs REST, responsividade e acessibilidade."
+      }
+    ],
+    "pretensao_salarial": 5500,
+    "disponibilidade": "15 dias",
+    "regime": "CLT",
+    "resumo": "Desenvolvedor front-end júnior com foco em React e experiência em projetos de e-commerce e portais corporativos."
+  },
+  {
+    "id": "004",
+    "nome": "Juliana Aparecida Ferreira",
+    "email": "juliana.ferreira@email.com",
+    "telefone": "(51) 95432-1098",
+    "experiencia_anos": 6,
+    "nivel": "Pleno/Sênior",
+    "habilidades": ["Python", "Django", "FastAPI", "PostgreSQL", "Redis", "Docker", "CI/CD", "AWS", "REST API"],
+    "idiomas": ["Português", "Inglês fluente"],
+    "formacao": "Bacharelado em Sistemas de Informação - PUCRS",
+    "historico": [
+      {
+        "empresa": "Fintech Pagamentos",
+        "cargo": "Desenvolvedora Back-end",
+        "periodo": "2021-2024",
+        "descricao": "APIs de pagamento com FastAPI, integração com gateways, pipelines CI/CD no GitHub Actions."
+      },
+      {
+        "empresa": "E-commerce Brasil",
+        "cargo": "Desenvolvedora Python",
+        "periodo": "2018-2021",
+        "descricao": "Backend com Django, otimização de queries, cache com Redis, deploy em AWS ECS."
+      }
+    ],
+    "pretensao_salarial": 16000,
+    "disponibilidade": "Imediata",
+    "regime": "PJ",
+    "resumo": "Desenvolvedora back-end experiente em Python, especializada em APIs de alta performance e sistemas de pagamento."
+  },
+  {
+    "id": "005",
+    "nome": "Thiago Souza Barbosa",
+    "email": "thiago.barbosa@email.com",
+    "telefone": "(85) 94321-0987",
+    "experiencia_anos": 10,
+    "nivel": "Sênior",
+    "habilidades": ["Java", "Python", "Spark", "Hadoop", "Kafka", "AWS", "GCP", "Airflow", "SQL", "NoSQL"],
+    "idiomas": ["Português", "Inglês avançado"],
+    "formacao": "MBA em Data Engineering - FIAP",
+    "historico": [
+      {
+        "empresa": "Telecom Brasil",
+        "cargo": "Data Engineer Lead",
+        "periodo": "2019-2024",
+        "descricao": "Arquitetura de data lake, pipelines com Spark e Kafka, liderança de time de 8 engenheiros de dados."
+      },
+      {
+        "empresa": "Varejo Nacional",
+        "cargo": "Engenheiro de Dados",
+        "periodo": "2014-2019",
+        "descricao": "ETL em larga escala, modelagem dimensional, integração de fontes heterogêneas."
+      }
+    ],
+    "pretensao_salarial": 28000,
+    "disponibilidade": "60 dias",
+    "regime": "PJ",
+    "resumo": "Data Engineer sênior com 10 anos de experiência em big data, arquitetura de dados em larga escala e liderança técnica."
+  },
+  {
+    "id": "006",
+    "nome": "Mariana Santos Oliveira",
+    "email": "mariana.oliveira@email.com",
+    "telefone": "(41) 93210-9876",
+    "experiencia_anos": 3,
+    "nivel": "Pleno",
+    "habilidades": ["Python", "R", "SQL", "Power BI", "Tableau", "Excel avançado", "Estatística"],
+    "idiomas": ["Português", "Inglês intermediário"],
+    "formacao": "Bacharelado em Estatística - UFPR",
+    "historico": [
+      {
+        "empresa": "Consultoria Analytics",
+        "cargo": "Analista de Dados",
+        "periodo": "2022-2024",
+        "descricao": "Dashboards executivos em Power BI, análises estatísticas, relatórios de performance de marketing."
+      },
+      {
+        "empresa": "Indústria Manufatura",
+        "cargo": "Analista de BI Jr",
+        "periodo": "2021-2022",
+        "descricao": "Relatórios automatizados, modelagem de dados para BI, ETL com SSIS."
+      }
+    ],
+    "pretensao_salarial": 8000,
+    "disponibilidade": "30 dias",
+    "regime": "CLT ou PJ",
+    "resumo": "Analista de dados com forte base estatística e expertise em visualização de dados e BI para tomada de decisão."
+  }
+]
